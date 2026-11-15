@@ -1,11 +1,11 @@
 [
   {
-    "name": "esp32s3-retro",
+    "name": "parserDSMR",
     "description": null,
-    "html_url": "https://github.com/mrWheel/esp32s3-retro",
+    "html_url": "https://github.com/mrWheel/parserDSMR",
     "homepage": null,
     "language": "C",
-    "updated_at": "2026-11-06T13:39:34Z",
+    "updated_at": "2026-11-14T21:18:27Z",
     "stargazers_count": 0,
     "has_pages": false,
     "pages_url": null,
@@ -18,12 +18,25 @@
     "html_url": "https://github.com/mrWheel/YAPP_Box",
     "homepage": "https://willem.aandewiel.nl/index.php/2022/01/02/yet-another-parametric-projectbox-generator/",
     "language": "OpenSCAD",
-    "updated_at": "2026-11-06T02:09:09Z",
-    "stargazers_count": 530,
+    "updated_at": "2026-11-11T21:57:06Z",
+    "stargazers_count": 532,
     "has_pages": false,
     "pages_url": null,
     "has_gitbook": true,
     "gitbook_url": "https://mrwheel-docs.gitbook.io/yappgenerator_en/"
+  },
+  {
+    "name": "esp32s3-retro",
+    "description": null,
+    "html_url": "https://github.com/mrWheel/esp32s3-retro",
+    "homepage": null,
+    "language": "C",
+    "updated_at": "2026-11-09T12:55:00Z",
+    "stargazers_count": 0,
+    "has_pages": false,
+    "pages_url": null,
+    "has_gitbook": false,
+    "gitbook_url": ""
   },
   {
     "name": "templateRepo",
